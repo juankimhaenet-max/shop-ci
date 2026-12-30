@@ -44,7 +44,7 @@ git push -u origin day18-cancel-test
 | 1 | `app/db/product_store.py` | `decrease_stock` 의 SQL 에서 `stock >= ?` 를 `stock > ?` 로 바꾸기 | `pytest` |
 | 2 | `app/services/order_service.py` | `cancel_order` 에서 `if canceled is None:` 과 그 아래 `return False` 지우기 | `mypy` |
 
-하나마다 아래 순서로 합니다.
+하나마다 아래 순서로 합니다.-----
 
 - [ ] 바꾼 뒤 `git commit -am "바꾼 내용"`, `git push` 로 올리기. 메시지는 "재고 확인 조건 바꾸기" 처럼 바꾼 내용을 적습니다
 - [ ] PR 화면에서 실패한 `CI / check` 를 누르고, 실패한 step 의 로그 읽기
